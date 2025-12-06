@@ -1,0 +1,22 @@
+Name and pitch ￼
+
+- Bold: Repcounter — a minimal, camera-based rep counter that tracks form and counts reps in real time.
+
+Problem and goal ￼
+
+- Bold: Why — counting reps manually is distracting and inconsistent.
+
+- Bold: What — use pose detection to auto-count reps with smooth thresholds and basic form feedback.
+
+Features ￼
+
+- Bold: Live camera preview with landmarks overlay.
+
+- Bold: Auto counting with start/stop and reset.
+
+- Bold: Form hints like “lower further” or “lockout more.”
+
+- Bold: Session stats: reps, tempo, estimated range of motion.
+
+Tech stack ￼
+
